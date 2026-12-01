@@ -1,6 +1,6 @@
 <div align="center">
 
-![Kirtijyoti Senapati — Java Backend Developer](https://raw.githubusercontent.com/Kirtijyoti/Kirtijyoti/3804acdbb453c4996351a5a7fbfd7434b08f0872/banner.svg)
+![Kirtijyoti Senapati — Java Backend Developer](https://raw.githubusercontent.com/Kirtijyoti/Kirtijyoti/0d4254d798a6594586161955dd0d181a9446c83b/banner.svg)
 
 [LinkedIn](https://www.linkedin.com/in/kirtijyoti-senapati-a1a027184/) · [LeetCode](https://leetcode.com/u/Kirtijyotisenapati/)
 
@@ -13,9 +13,9 @@
 
 </div>
 
-## Java backend development, from features to production support
+## Java backend engineering
 
-I'm **Kirtijyoti**, a **System Engineer at Tata Consultancy Services** with five years in Java backend development. I build and support Spring Boot services, REST APIs and database-backed applications.
+I'm **Kirtijyoti**, a **Java Backend Developer and System Engineer at Tata Consultancy Services**, with **5+ years at TCS**. I build and support Spring Boot services, REST APIs and PostgreSQL-backed applications.
 
 My work spans feature development, service integrations, SQL optimization, unit testing and production troubleshooting. I enjoy tracing a problem across the API, service and database layers and making the fix easier to maintain.
 
@@ -28,17 +28,17 @@ My work spans feature development, service integrations, SQL optimization, unit 
 | Quality & reliability | JUnit, Mockito, Resilience4j, exception handling |
 | Delivery | Git, Jenkins, CI/CD, Agile / Scrum |
 
-### What I'm building on
+### AI, cloud and developer tools
 
 - **AI application development:** personal work with Spring AI and Retrieval-Augmented Generation (RAG).
 - **Cloud & distributed systems:** AWS knowledge; personal exploration of Spring Cloud, Kafka, Redis, Docker and Kubernetes.
-- **Developer tools:** Claude for AI-assisted development, prompt engineering and agentic AI concepts.
+- **Developer tools:** Claude for AI-assisted development, and familiarity with prompt engineering and agentic AI concepts.
 
 ### Languages in my public code
 
 ![Public code by bytes: Java 95.9%, Dockerfile 4.1%. Snapshot: 3 November 2026.](./languages.svg)
 
-Based on GitHub's language data for my public code repositories. This measures code size, not proficiency. [Data and sources](./language-data.json).
+Code-size share across my public repositories. [Data and sources](./language-data.json).
 
 ### Connect
 
